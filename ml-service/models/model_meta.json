@@ -1,0 +1,26 @@
+{
+  "accuracy_estimate": 0.6944,
+  "feature_dim": 13,
+  "classes": [
+    "african",
+    "australia",
+    "canada",
+    "england",
+    "indian",
+    "ireland",
+    "newzealand",
+    "philippines",
+    "scotland",
+    "singapore",
+    "us",
+    "wales"
+  ],
+  "british_family": [
+    "england",
+    "ireland",
+    "scotland",
+    "wales"
+  ],
+  "model_path": "C:\\Users\\mdfai\\OneDrive\\Desktop\\vibe\\accent-scorer\\ml-service\\models\\british_accent_scorer.joblib",
+  "training": "synthetic-speech-features"
+}

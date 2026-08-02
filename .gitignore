@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# app data / local models
+/data
+/ml-service/models/*.joblib
+__pycache__/
+*.pyc
+.venv/
